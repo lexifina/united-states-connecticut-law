@@ -1,12 +1,8 @@
-# Amendment Article IV (Amending Article First)
+# Amendment Article V (Amending Article First)
 
-*Adopted December 22, 1972.*
+*Adopted November 27, 1974.*
 
-(Trial by jury. Challenging of jurors.)
-Section 19 of article first of the Constitution is amended to read as follows:
-The right of trial by jury shall remain inviolate, the number of such jurors, which 
-shall not be less than six, to be established by law; but no person shall, for a capital 
-offense, be tried by a jury of less than twelve jurors without his consent. In all civil 
-and criminal actions tried by a jury, the parties shall have the right to challenge jurors 
-peremptorily, the number of such challenges to be established by law. The right to 
-question each juror individually by counsel shall be inviolate.
+(Equal protection. No segregation or discrimination.)
+Section 20 of article first of the Constitution is amended to read as follows:
+1No person shall be denied the equal protection of the law nor be subjected to segregation or discrimination in the exercise or enjoyment of his or her civil or political 
+rights because of religion, race, color, ancestry, national origin or sex.
