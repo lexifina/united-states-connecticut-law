@@ -1,8 +1,9 @@
-# Amendment Article VII (Amending Article Sixth)
+# Amendment Article IX (Amending Article Sixth)
 
-*Adopted November 27, 1974.*
+*Adopted November 24, 1976.*
 
-(Forfeiture and restoration of electoral privileges.)
-Section 3 of article sixth of the Constitution is amended to read as follows:
-The general assembly shall by law prescribe the offenses on conviction of which the 
-right to be an elector and the privileges of an elector shall be forfeited and the conditions on which and methods by which such rights may be restored.
+(Qualifications of electors.)
+Section 1 of article sixth of the Constitution is amended to read as follows:
+Every citizen of the United States who has attained the age of eighteen years, who is 
+a bona fide resident of the town in which he seeks to be admitted as an elector and who 
+takes such oath, if any, as may be prescribed by law, shall be qualified to be an elector.
