@@ -1,14 +1,15 @@
-# Amendment Article VIII (Amending Article Fifth)
+# Amendment Article XI (Amending Article Fifth)
 
-*Adopted November 27, 1974.*
+*Adopted November 24, 1976.*
 
-(Justices of the Peace.)
-Section 1. Section 5 of article fifth of the Constitution is repealed. 
-(Age limitation, exception.)
-Sec. 2. Section 6 of said article fifth is amended to read as follows:
-1No judge shall be eligible to hold his office after he shall arrive at the age of seventy 
-years, except that a chief justice or judge of the supreme court, a judge of the superior 
-court, or a judge of the court of common pleas, who has attained the age of seventy 
-years and has become a state referee may exercise, as shall be prescribed by law, the 
-powers of the superior court or court of common pleas on matters referred to him as 
-a state referee.
+(Judicial censure, removal or suspension. Judicial Review Council.)
+Article fifth of the Constitution is amended by adding a new section to read as 
+follows:
+In addition to removal by impeachment and removal by the governor on the address 
+of two-thirds of each house of the general assembly, judges of all courts, except those 
+courts to which judges are elected, may, in such manner as shall by law be prescribed, 
+be removed or suspended by the supreme court. The general assembly may establish a 
+
+judicial review council which may also, in such manner as shall by law be prescribed, 
+censure any such judge or suspend any such judge for a definite period not longer than 
+one year.
