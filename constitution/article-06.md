@@ -1,9 +1,6 @@
-# Amendment Article IX (Amending Article Sixth)
+# Amendment Article XIII (Amending Article Sixth)
 
-*Adopted November 24, 1976.*
+*Adopted November 26, 1980.*
 
-(Qualifications of electors.)
-Section 1 of article sixth of the Constitution is amended to read as follows:
-Every citizen of the United States who has attained the age of eighteen years, who is 
-a bona fide resident of the town in which he seeks to be admitted as an elector and who 
-takes such oath, if any, as may be prescribed by law, shall be qualified to be an elector.
+(Removal to another town.)
+Section 9 of article sixth of the Constitution is repealed.
