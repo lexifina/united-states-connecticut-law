@@ -1,77 +1,51 @@
-# Amendment Article XXII (Amending Article Fourth)
+# Amendment Article XXX (Amending Article Fourth)
 
-*Adopted November 28, 1984.*
+*Adopted November 29, 2000.*
 
-Section 18 of article fourth of the Constitution is amended to read as follows:
-a. In case of the death, resignation, refusal to serve or removal from office of the 
-governor, the lieutenant-governor shall, upon taking the oath of office of governor, be 
-governor of the state until another is chosen at the next regular election for governor 
-and is duly qualified.
-b. In case of the impeachment of the governor or of his absence from the state, 
-the lieutenant-governor shall exercise the powers and authority and perform the duties 
-appertaining to the office of governor until, if the governor has been impeached, he is 
-acquitted or, if absent, he has returned.
-c. Whenever the governor transmits to the lieutenant-governor his written declaration that he is unable to exercise the powers and perform the duties of his office, and 
-until the governor transmits to the lieutenant-governor a written declaration to the 
-contrary, the lieutenant-governor shall exercise the powers and authority and perform 
-the duties appertaining to the office of governor as acting governor.
-d. In the absence of a written declaration of incapacity by the governor, whenever the lieutenant-governor or a majority of the members of the council on guber -
-natorial incapacity transmits to the council on gubernatorial incapacity a written 
-declaration that the governor is unable to exercise the powers and perform the duties 
-of his office, the council shall convene within forty-eight hours after the receipt 
-of such written declaration to determine if the governor is unable to exercise the 
-powers and perform the duties of his office. If the council, within fourteen days 
-after it is required to convene, determines by two-thirds vote that the governor is 
-unable to exercise the powers and perform the duties of his office, it shall transmit a written declaration to that effect to the president pro tempore of the senate 
+(Sheriffs for the several counties.)
+Section 1. Section 25 of article fourth of the Constitution is repealed.
+(Reapportionment procedure. Reapportionment Committee.)
+Sec. 2. Subsection a. of article twenty-sixth of the amendments to the Constitution 
+is amended to read as follows:
+1a. The assembly and senatorial districts and congressional districts as now established by law shall continue until the regular session of the general assembly next 
+after the completion of the taking of the next census of the United States. On or before 
+the fifteenth day of February next following the year in which the decennial census 
+of the United States is taken, the general assembly shall appoint a reapportionment 
+committee consisting of four members of the senate, two who shall be designated by 
+the president pro tempore of the senate and two who shall be designated by the minority leader of the senate, and four members of the house of representatives, two who 
+shall be designated by the speaker of the house of representatives and two who shall 
+be designated by the minority leader of the house of representatives, provided there 
+are members of no more than two political parties in either the senate or the house of 
+representatives. In the event that there are members of more than two political parties 
+in a house of the general assembly, all members of that house belonging to the parties 
+other than that of the president pro tempore of the senate or the speaker of the house 
+of representatives, as the case may be, shall select one of their number, who shall designate two members of the committee in lieu of the designation by the minority leader 
+of that house. Such committee shall advise the general assembly on matters of apportionment. Upon the filing of a report of such committee with the clerk of the house of 
+representatives and the clerk of the senate, the speaker of the house of representatives 
+and the president pro tempore of the senate shall, if the general assembly is not in 
+regular session, convene the general assembly in special session for the sole purpose 
+of adopting a plan of districting. Upon the request of the speaker of the house of representatives and the president pro tempore of the senate, the secretary of the state shall 
+give notice of such special session by mailing a true copy of the call of such special 
+session, by registered or certified mail, return receipt requested, to each member of 
+the house of representatives and of the senate at his or her address as it appears upon 
+the records of said secretary not less than ten nor more than fifteen days prior to the 
+date of convening of such special session or by causing a true copy of the call to be 
+delivered to each member by a constable, state policeman or indifferent person at least 
+twenty-four hours prior to the time of convening of such special session. Such general 
+assembly shall, upon roll call, by a yea vote of at least two-thirds of the membership of 
+each house, adopt such plan of districting as is necessary to preserve a proper appor -
+tionment of representation in accordance with the principles recited in this article. 
+Thereafter the general assembly shall decennially at its next regular session or special 
+session called for the purpose of adopting a plan of districting following the completion of the taking of the census of the United States, upon roll call, by a yea vote of at 
+least two-thirds of the membership of each house, adopt such plan of districting as is 
+necessary in accordance with the provisions of this article.
 
-and the speaker of the house of representatives and to the lieutenant-governor and 
-the lieutenant-governor, upon receipt of such declaration, shall exercise the powers 
-and authority and discharge the duties appertaining to the office of the governor as 
-acting governor; otherwise, the governor shall continue to exercise the powers and 
-discharge the duties of his office. Upon receipt by the president pro tempore of the 
-senate and the speaker of the house of representatives of such a written declaration 
-from the council, the general assembly shall, in accordance with its rules, decide the 
-issue, assembling within forty-eight hours for that purpose if not in session. If the 
-general assembly, within twenty-one days after receipt of the written declaration or, 
-if the general assembly is not in session, within twenty-one days after the general 
-assembly is required to assemble, determines by two-thirds vote of each house that 
-the governor is unable to exercise the powers and discharge the duties of his office, 
-the lieutenant-governor shall continue to exercise the powers and authority and 
-perform the duties appertaining to the office of governor; otherwise, the governor 
-shall resume the powers and duties of his office.
-e. In the absence of a written declaration of incapacity by the governor and in 
-an emergency, when the governor is unable to exercise the powers and perform the 
-duties of his office and the business of the state requires the immediate exercise of 
-those powers and performance of those duties, the lieutenant-governor shall transmit 
-to the council on gubernatorial incapacity a written declaration to that effect and 
-thereupon shall exercise the powers and authority and discharge the duties apper -
-taining to the office of governor as acting governor. The council shall convene or the 
-members of the council shall otherwise communicate with each other collectively 
-within twenty-four hours after the receipt of such written declaration to determine 
-if the governor is unable to exercise the powers and perform the duties of his office. 
-If the council, within fourteen days after it is required to convene, determines by 
-two-thirds vote that the governor is unable to exercise the powers and perform the 
-duties of his office, it shall transmit a written declaration to that effect to the president pro tempore of the senate and the speaker of the house of representatives and 
-to the lieutenant-governor and the lieutenant-governor shall continue to exercise the 
-powers and authority and perform the duties appertaining to the office of governor 
-as acting governor; otherwise, the governor shall resume the powers and duties of his 
-office. Upon receipt by the president pro tempore of the senate and the speaker of the 
-house of representatives of such a written declaration from the council, the general 
-assembly shall, in accordance with its rules, decide the issue, assembling within 
-forty-eight hours for that purpose if not in session. If the general assembly, within 
-twenty-one days after receipt of the written declaration or, if the general assembly 
-is not in session, within twenty-one days after the general assembly is required to 
-assemble, determines by two-thirds vote of each house that the governor is unable 
-to exercise the powers and discharge the duties of his office, the lieutenant-governor 
-shall continue to exercise the powers and authority and perform the duties appertaining to the office of governor; otherwise, the governor shall resume the powers and 
-duties of his office.
-f. Whenever the governor transmits to the president pro tempore of the senate and 
-the speaker of the house of representatives his written declaration that no inability 
-exists he shall resume the powers and duties of his office upon the determination by a 
-majority vote of each house of the general assembly, in accordance with its rules, that 
-he is able to exercise the powers and perform the duties of his office.
-
-g. There shall be a council on gubernatorial incapacity, the membership, procedures and terms of office of the members of which the general assembly shall establish 
-by law.
-h. The supreme court shall have original and exclusive jurisdiction to adjudicate 
-disputes or questions arising under this section.
+1 Under former provisions: Completion of census means the figures broken down into counties, towns and wards and 
+officially released to the public and available for use by the General Assembly. The General Assembly convening next 
+after the completion of the federal census has the power, but not the duty, to alter senatorial districts and intervening 
+sessions have no continuing duty to redistrict. 141 C. 1. Sec. 6d, 6e cited. 163 C. 637. Plan used on interim basis by 
+court order, when. 164 C. 8. Cited. Id. Sec. 6a cited. Id. Sec. 6b cited. Id. The plan of apportionment adopted pursuant 
+to the provisions of this section does not violate the equal protection clause of the fourteenth amendment to the federal 
+constitution. 165 C. 316. Cited. 187 C. 721; 222 C. 166. Federal “one person one vote” principle, see Reynolds v. Sims, 
+377 U.S. 533, cited; federal constitutional requirements for fair voting standards cited; reconciliation of principle and 
+town integrity principle discussed. Id. Sec. 6c, 6d cited. Id. Cited. 230 C. 441; 231 C. 602.
