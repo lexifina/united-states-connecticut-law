@@ -1,26 +1,14 @@
-# Amendment Article XXVIII (Amending Article Third)
+# Amendment Article XXXII (Amending Article Third)
 
-*Adopted November 25, 1992.*
+*Adopted November 28, 2018.*
 
-(Limit on state expenditures. Maximum authorized increase; “emergency or 
-extraordinary circumstances”; definitions to be defined by general assembly. 
-Surplus.)
-Article third of the Constitution is amended by adding section 18 as follows:
-Sec. 18. (a) The amount of general budget expenditures authorized for any fiscal 
-year shall not exceed the estimated amount of revenue for such fiscal year.
-(b) The general assembly shall not authorize an increase in general budget expenditures for any fiscal year above the amount of general budget expenditures author -
-ized for the previous fiscal year by a percentage which exceeds the greater of the 
-percentage increase in personal income or the percentage increase in inflation, unless 
-the governor declares an emergency or the existence of extraordinary circumstances 
-and at least three-fifths of the members of each house of the general assembly vote to 
-exceed such limit for the purposes of such emergency or extraordinary circumstances. 
-The general assembly shall by law define “increase in personal income”, “increase 
-in inflation” and “general budget expenditures” for the purposes of this section and 
-may amend such definitions, from time to time, provided general budget expenditures 
-shall not include expenditures for the payment of bonds, notes or other evidences of 
-
-indebtedness. The enactment or amendment of such definitions shall require the vote 
-of three-fifths of the members of each house of the general assembly.
-(c) Any unappropriated surplus shall be used to fund a budget reserve fund or for 
-the reduction of bonded indebtedness; or for any other purpose authorized by at least 
-three-fifths of the members of each house of the general assembly.
+(Special Transportation Fund. Resources of fund to be expended for transportation purposes.)
+Article third of the Constitution is amended by adding section 19 as follows:
+Sec. 19. The Special Transportation Fund shall remain a perpetual fund. The general 
+assembly shall direct the resources of said fund solely for transportation purposes, 
+including the payment of debt service on obligations of the state incurred for transportation purposes. Sources of funds, moneys and receipts of the state credited, deposited 
+or transferred to said fund by state law on or after the effective date of this amendment 
+shall be credited, deposited or transferred to the Special Transportation Fund, so long 
+as such sources are authorized by statute to be collected or received by the state, or any 
+officer thereof, and the general assembly shall enact no law authorizing the resources 
+of said fund to be expended other than for transportation purposes.
