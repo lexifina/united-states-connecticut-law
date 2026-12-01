@@ -22,7 +22,7 @@ Sections a later public act rewrites from a stated day ("On and after July 1, 20
 
 ## Where the text comes from
 
-[General Statutes of Connecticut](https://www.cga.ct.gov/current/pub/titles.htm), Connecticut General Assembly (Legislative Commissioners' Office). Only statute text is taken: section headings and bodies. Source notes, history notes, annotations and cross-references are left out. The State Constitution is not in this first build; no reusable official text of it was found on the General Assembly site.
+[General Statutes of Connecticut](https://www.cga.ct.gov/current/pub/titles.htm), Connecticut General Assembly (Legislative Commissioners' Office). Only statute text is taken: section headings and bodies. Source notes, history notes, annotations and cross-references are left out. The State Constitution was not in the first build; it has since been added (`constitution/`).
 
 ## Dates
 

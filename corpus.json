@@ -1,0 +1,17 @@
+{
+  "corpus": "us/connecticut/acts",
+  "path": "united-states/connecticut/acts",
+  "name": "Connecticut law: the constitution, the code, session laws, the administrative code, the register, court rules and city codes",
+  "label": "Connecticut law",
+  "language": "en",
+  "code": "US-CT",
+  "coverage": "25,875 dated versions of 54,414 files from 1858-06-07 to 2026-11-30: constitution 16 files; code 28,651 files; session laws 7,722 files, 1858-2026; administrative code 17,672 files; register 246 files, 2015-2026; court rules 93 files; city codes (1 city) 14 files",
+  "history": "in-force",
+  "history_from": "1858-06-07",
+  "record_to": "2026-11-30",
+  "checked_on": "2026-12-01",
+  "in_force_trailer": "In-force",
+  "publisher": "Connecticut Legislative Commissioners' Office",
+  "future_branch": "future",
+  "record_note": "Publisher: Connecticut Legislative Commissioners' Office. Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes."
+}
