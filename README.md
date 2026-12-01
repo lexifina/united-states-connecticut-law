@@ -16,7 +16,7 @@ Every title of the General Statutes with a section in force: 72 titles (Titles 4
 | Folders | Versions | History |
 | --- | --- | --- |
 | 66 titles other than those listed below | revisions of 2019, 2021, 2023 and 2025; 2026 supplement where applicable | from January 1, 2019 |
-| `title-3/`, `title-4/`, `title-5/`, `title-12/`, `title-14/`, `title-38a/` | revision of 2025; 2026 supplement where applicable | from January 1, 2025 |
+| `code/title-3/`, `code/title-4/`, `code/title-5/`, `code/title-12/`, `code/title-14/`, `code/title-38a/` | revision of 2025; 2026 supplement where applicable | from January 1, 2025 |
 
 Sections a later public act rewrites from a stated day ("On and after July 1, 2026, this section ... is to read as follows") change on that day, up to the build day.
 
